@@ -1,0 +1,8 @@
+[viewAdvisory]
+other = "Leggi l'advisory"
+
+[affected]
+other = "Affette"
+
+[patched]
+other = "Corretto in"

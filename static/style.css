@@ -138,3 +138,26 @@
 .chroma .hl {
   background-color: color-mix(in srgb, var(--gb-yellow) 8%, transparent) !important;
 }
+
+
+/*
+ * Findings / security advisories.
+ * Reuses the terminal theme's native .post list classes; only the
+ * severity label is colored with the gruvbox palette.
+ */
+
+.finding-severity {
+  font-weight: bold;
+}
+
+.finding--high .finding-severity {
+  color: var(--gb-red);
+}
+
+.finding--medium .finding-severity {
+  color: var(--gb-orange);
+}
+
+.finding--low .finding-severity {
+  color: var(--gb-green);
+}

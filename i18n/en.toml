@@ -1,0 +1,8 @@
+[viewAdvisory]
+other = "View advisory"
+
+[affected]
+other = "Affected"
+
+[patched]
+other = "Patched in"
