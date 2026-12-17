@@ -161,3 +161,21 @@
 .finding--low .finding-severity {
   color: var(--gb-green);
 }
+
+.finding .post-title a:hover,
+.finding .post-title a:focus-visible {
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 4px;
+}
+
+.finding-report-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.finding-report-link:hover,
+.finding-report-link:focus-visible {
+  text-decoration-style: dotted;
+}
