@@ -10,6 +10,8 @@ My interest in computing started with a simple question: *how does this actually
 
 I'm a sysadmin at **POuL** (Politecnico Open unix Lab), the student association at Polimi built around Linux and open-source culture — where I manage infrastructure and get my hands dirty with the kind of problems you don't find in a classroom.
 
+I'm also a package maintainer in **nixpkgs**, the NixOS package repository, where I handle packaging, version updates, dependency fixes, and coordination with upstream projects.
+
 My main focus is **cybersecurity**: system hardening, secure infrastructure, and understanding how things break. Alongside that, I run a Kubernetes homelab at home and have a growing interest in Linux internals and kernel development.
 
 I care about open-source not just as a software preference but as a way of working: knowledge shared, tools built in the open, communities that actually help each other.
