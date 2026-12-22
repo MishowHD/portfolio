@@ -12,6 +12,7 @@ Giacomo Di Clerico — studente di ingegneria informatica · cybersecurity
 $ cat about.txt
 Sysadmin al POuL — il laboratorio open source del Politecnico.
 Studio ingegneria informatica con focus su cybersecurity.
+Package maintainer in nixpkgs (NixOS).
 ```
 
 ```console

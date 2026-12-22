@@ -12,6 +12,7 @@ Giacomo Di Clerico — computer engineering student · cybersecurity
 $ cat about.txt
 Sysadmin at POuL — the open source student lab at Polimi.
 Studying computer engineering with a focus on cybersecurity.
+Package maintainer in nixpkgs (NixOS).
 ```
 
 ```console
