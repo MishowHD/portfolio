@@ -5,6 +5,14 @@ draft = false
 description = 'Advisory di sicurezza e vulnerabilità che ho segnalato e divulgato pubblicamente.'
 
 [[findings]]
+title = 'services.writefreely creates admin user with static password'
+project = 'nixpkgs'
+date = '2026-12-22'
+severity = 'High'
+url = 'https://github.com/NixOS/nixpkgs/security/advisories/GHSA-2rwr-2hj6-rj55'
+summary = "Il modulo NixOS services.writefreely creava l'utente amministratore con la password notoria \"nixos\" a meno che initialPasswordFile non fosse configurato esplicitamente, permettendo a chiunque conosca il nome utente admin di accedere finché la password non veniva cambiata."
+
+[[findings]]
 title = 'dms backup restore: unvalidated symlinks in tar extraction allow arbitrary file write and code execution'
 project = 'dux-shell'
 date = '2026-12-17'
